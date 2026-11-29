@@ -147,12 +147,13 @@ Visualização Web - Tabela 655 (IPCA - Ago/1999 a Jun/2006) [IBGE]: https://sid
 
 ### AÇÕES - FUNDAMENTALISTA
 
-Dados B3 (API REST + MCP, 36 ferramentas somente leitura, sem chave) - Info: https://dadosb3.com - MCP: https://dadosb3.com/mcp
 Fundamentus: https://fundamentus.com.br/
 \
 Oceans14: https://www.oceans14.com.br/
 \
 Fundamentei: https://fundamentei.com/
+\
+Dados B3 (API REST + MCP) - Info: https://dadosb3.com - MCP: https://dadosb3.com/mcp
 
 
 ### TESOURO DIRETO
@@ -191,17 +192,6 @@ Dados de Fundos (HTML) [ANBIMA Data]: https://data.anbima.com.br/fundos
 Yahoo Finance: https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1640995200&period2=1651363200&events=div,splits&includePrePost=true
 
 
-### SERVIÇOS PROFISSIONAIS
-
-Comdinheiro: https://comdinheiro.com.br
-\
-APIs Fintz: https://fintz.com.br
-\
-Algoseek: https://www.algoseek.com
-\
-Dados de Mercado API: https://www.dadosdemercado.com.br/api/docs
-
-
 ### PACOTES
 
 ##### PYTHON
@@ -234,8 +224,21 @@ CEI Crawler: https://github.com/Menighin/cei-crawler
 [Tutorial RPubs (Séries Temporais/Finanças)](https://rpubs.com/frank-pinho/517779): Exemplo prático de extração de dados no R
 
 
-### Sites
+### SERVIÇOS PROFISSIONAIS
 
+Comdinheiro: https://comdinheiro.com.br
+\
+APIs Fintz: https://fintz.com.br
+\
+Algoseek: https://www.algoseek.com
+\
+Dados de Mercado API: https://www.dadosdemercado.com.br/api/docs
+
+
+### SITES
+
+InvestTester (Simulador de Carteiras, Backtest e Algo Trading): https://investtester.com/ (https://github.com/Tpessia/invest-tester)
+\
 Considere a Inflação: https://www.considereainflacao.com.br/ (https://github.com/danielbm/considere)
 \
 Dados Abertos Brasil: https://www.gustavofurtado.com.br/dab.html (https://github.com/GusFurtado/DadosAbertosBrasil)
