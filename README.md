@@ -144,6 +144,11 @@ Visualização Web - Tabela 655 (IPCA - Ago/1999 a Jun/2006) [IBGE]: https://sid
 #### IEX Trading
 \- https://iextrading.com/
 
+#### SLDX
+\- Info: https://api.sldx.com.br/docs/
+\
+\- https://api.sldx.com.br/stock-price/PETR4
+
 
 ### AÇÕES - FUNDAMENTALISTA
 
