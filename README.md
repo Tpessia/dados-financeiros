@@ -137,9 +137,9 @@ Visualização Web - Tabela 655 (IPCA - Ago/1999 a Jun/2006) [IBGE]: https://sid
 \- https://eodhd.com/financial-apis/api-for-historical-data-and-volumes
 
 #### brapi
-\- Info: https://brapi.ga/docs
+\- Info: https://brapi.dev/docs
 \
-\- https://brapi.ga
+\- https://brapi.dev
 
 #### IEX Trading
 \- https://iextrading.com/
