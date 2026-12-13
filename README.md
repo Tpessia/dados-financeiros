@@ -208,6 +208,8 @@ DadosAbertosBrasil: https://github.com/GusFurtado/DadosAbertosBrasil
 
 ##### NODE.JS
 CEI Crawler: https://github.com/Menighin/cei-crawler
+\
+[market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker): verifica a qualidade de séries diárias (OHLCV, desdobramentos, dividendos e fundamentos) vindas do Yahoo Finance, da Alpha Vantage ou de arquivos CSV/JSON, com 39 regras e nota de 0 a 100; CLI, SDK TypeScript e GitHub Action (MIT)
 
 ##### R 
 [GetDFPData2](https://github.com/msperlin/GetDFPData2): Financial Statements (asset/liabilities/cashflow) from the DFP (demonstrativos financeiros padronizados) for companies traded at B3/Brazil
